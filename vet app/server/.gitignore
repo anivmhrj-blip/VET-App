@@ -1,0 +1,6 @@
+node_modules
+.env
+.github
+!.github/workflows
+.DS_Store
+public
